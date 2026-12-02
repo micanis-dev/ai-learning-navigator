@@ -16,7 +16,7 @@ export default component$(() => {
       <ScrollArea>
         <div class="flex flex-col gap-3 px-4 pt-6 pb-4">
           <GoalCard goal={data.goal} />
-          <NextLessonCard lesson={data.next} />
+          <NextLessonCard lesson={data.next} totalSteps={data.goal.totalSteps} />
           <RecentCard lessons={data.recent} />
         </div>
       </ScrollArea>

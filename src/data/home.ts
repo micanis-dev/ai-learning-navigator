@@ -4,6 +4,9 @@ export interface LearningGoal {
   title: string;
   /** 0–100 */
   progress: number;
+  /** 目標までのステップ数と、そのうち終えた数 */
+  totalSteps: number;
+  completedSteps: number;
 }
 
 export interface NextLesson {
@@ -29,11 +32,11 @@ export interface HomeData {
 
 export const homeData: HomeData = {
   unreadNotifications: 99,
-  goal: { title: "日々の作業をAIで時短する", progress: 60 },
+  goal: { title: "日々の作業をAIで時短できるようになろう", progress: 60, totalSteps: 5, completedSteps: 3 },
   next: {
-    step: 3,
+    step: 4,
     minutes: 10,
-    title: "プロンプトで\n文章を要約する",
+    title: "プロンプトで文章を\n要約できるようになろう",
     goal: "長文を3行にまとめる",
   },
   recent: [

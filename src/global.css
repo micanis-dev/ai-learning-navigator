@@ -3,7 +3,7 @@
 /*
  * デザイントークン — Figma「Home Theme」コレクション（Light / Dark）と同じ値。
  * 名前は Qwik UI（styled kit）の規約に合わせる: background / foreground / primary / card / muted / border ...
- * blue = ブランド, neutral = 文字, slate = 面・線・アイコン。
+ * blue = ブランド（primary は塗り、highlight は文字・線。ライトでは同じ色）, neutral = 文字とそれに添えるアイコン, slate = 面・線。
  * Tailwind v4 の標準パレット（oklch）は Figma の hex より鮮やかに出るため、hex で固定する
  */
 :root {
@@ -20,11 +20,9 @@
   --accent: #f1f5f9; /* slate-100 */
   --accent-foreground: #262626; /* neutral-800 */
   --border: #f1f5f9; /* slate-100 */
-  --ring: #3b82f6; /* blue-500 */
-  --highlight: #3b82f6; /* blue-500: 進捗・完了チェック */
-  --icon: #94a3b8; /* slate-400 */
+  --ring: #2563eb; /* blue-600 */
+  --highlight: #2563eb; /* blue-600: 面の上に置く青（進捗バー・ラベル・選択中のタブ） */
   --tab: #ffffff;
-  --tab-active: #2563eb; /* blue-600 */
   color-scheme: light;
 }
 
@@ -41,10 +39,8 @@
     --accent-foreground: #fafafa; /* neutral-50 */
     --border: #334155; /* slate-700 */
     --ring: #60a5fa; /* blue-400 */
-    --highlight: #60a5fa; /* blue-400 */
-    --icon: #64748b; /* slate-500 */
+    --highlight: #60a5fa; /* blue-400: 暗い面では塗り（primary）より明るい青で読ませる */
     --tab: #0f172a; /* slate-900 */
-    --tab-active: #60a5fa; /* blue-400 */
     color-scheme: dark;
   }
 }
@@ -65,9 +61,7 @@
   --color-border: var(--border);
   --color-ring: var(--ring);
   --color-highlight: var(--highlight);
-  --color-icon: var(--icon);
   --color-tab: var(--tab);
-  --color-tab-active: var(--tab-active);
 
   /* Qwik UI のカード・ボタンの角丸 */
   --radius-base: var(--radius-md);

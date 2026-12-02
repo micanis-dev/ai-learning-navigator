@@ -30,10 +30,10 @@ export const TabBar = component$(() => {
             aria-current={active ? "page" : undefined}
             class={[
               "flex h-[54px] flex-1 flex-col items-center gap-0.5 pt-[5px] text-[10.5px]",
-              active ? "font-bold text-tab-active" : "font-medium text-muted-foreground",
+              active ? "font-bold text-highlight" : "font-medium text-muted-foreground",
             ]}
           >
-            <span class={["grid h-[30px] w-[52px] place-items-center", !active && "text-icon"]}>
+            <span class="grid h-[30px] w-[52px] place-items-center">
               <Icon icon={icon} strokeWidth={active ? 2.2 : 1.8} class="size-6" />
             </span>
             {label}
